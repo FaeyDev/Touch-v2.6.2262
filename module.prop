@@ -1,0 +1,7 @@
+id=ngentouch_module
+name=NgenTouch ⚡️
+version=v2.6.2 - EOL
+versionCode=262
+author=eraselk
+description=A magisk module that can reduce touch latency and increase responsiveness.
+updateJson=https://raw.githubusercontent.com/eraselk/NgenTouch-OpenSource/main/update.json
